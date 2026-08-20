@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>ViaCEP</title>
+
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <form>
+        <label>CEP:</label>
+        <input
+            name="cep"
+            type="text"
+            id="cep"
+            maxlength="9"
+            onblur="pesquisacep(this.value);"
+        >
+
+        <br>
+
+        <label>Rua:</label>
+        <input name="rua" type="text" id="rua">
+
+        <br>
+
+        <label>Bairro:</label>
+        <input name="bairro" type="text" id="bairro">
+
+        <br>
+
+        <label>Cidade:</label>
+        <input name="cidade" type="text" id="cidade">
+
+        <br>
+
+        <label>Estado:</label>
+        <input name="uf" type="text" id="uf">
+
+        <br>
+
+        <label>IBGE:</label>
+        <input name="ibge" type="text" id="ibge">
+    </form>
+
+</body>
+</html>
